@@ -14,7 +14,7 @@ import (
 	"strings"
 )
 
-const FeatureVersion = 1
+const FeatureVersion = 2
 
 const (
 	tempoTolerance = 0.04
