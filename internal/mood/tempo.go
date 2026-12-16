@@ -13,6 +13,9 @@ const (
 	halfTimeMinBPM    = 160.0
 	halfTimeMaxEnergy = 0.35
 
+	veryFastMinBPM    = 185.0
+	veryFastMaxEnergy = 0.60
+
 	lagSearchMin  = 10.0
 	lagSearchMax  = 150.0
 	lagSearchStep = 0.1
@@ -124,6 +127,9 @@ func variance(x []float64) float64 {
 
 func resolveHalfTime(tempo, energy float64) float64 {
 	if tempo >= halfTimeMinBPM && energy < halfTimeMaxEnergy {
+		return tempo / 2
+	}
+	if tempo >= veryFastMinBPM && energy < veryFastMaxEnergy {
 		return tempo / 2
 	}
 	return tempo

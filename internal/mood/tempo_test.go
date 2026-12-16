@@ -38,7 +38,11 @@ func TestResolveHalfTime(t *testing.T) {
 	}{
 		{"fast and quiet is halved", 185, 0.20, 92.5},
 		{"fast and loud stays", 185, 0.60, 185},
-		{"at threshold energy stays", 185, 0.35, 185},
+		{"at threshold energy stays", 170, 0.35, 170},
+		{"very fast and mid energy is halved", 199, 0.45, 99.5},
+		{"very fast at tempo threshold is halved", 185, 0.40, 92.5},
+		{"just below very fast threshold stays", 184, 0.40, 184},
+		{"very fast and loud stays", 199, 0.60, 199},
 		{"just below tempo threshold stays", 159, 0.20, 159},
 		{"at tempo threshold is halved", 160, 0.20, 80},
 		{"slow and quiet stays", 90, 0.10, 90},
