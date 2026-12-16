@@ -47,6 +47,7 @@ jobs:
           path: .
           fail-build: true
           severity-cutoff: high
+          output-format: table
       - uses: actions/upload-artifact@v7.0.2
         with:
           name: mood-binaries
